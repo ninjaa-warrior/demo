@@ -3,8 +3,6 @@ import PGList from "../Components/PgList/PGList"
 import Header from "../Components/PgList/Header";
 import Dashboard from "../Components/Dashboard/Dashboard";
 
-<<<<<<< HEAD
-=======
 // Header Component
 function Header() {
   return (
@@ -13,13 +11,9 @@ function Header() {
       <div className="flex-1 text-left">
         <h1 className="text-xl font-bold">PGNIX</h1>
       </div>
->>>>>>> 7dcf1d23b35e9e60d545e3a61e6c3c63f7cb3f15
 
 
 
-<<<<<<< HEAD
-=======
-// PG Card Component (for reusability)
 function PGCard({ pg }) {
   return (
     <div className="bg-white rounded-lg shadow p-4 border hover:shadow-lg transition">
@@ -48,7 +42,7 @@ function PGCard({ pg }) {
   );
 }
 
-// PG List Component
+
 function PGList() {
   const pgData = [
     { id: 1, name: "Sunrise PG", location: "Noida Sector 125", rent: 8000, available: true, image: "https://picsum.photos/seed/1/300/200" },
@@ -87,21 +81,19 @@ function PGList() {
   );
 }
 
-// Home Page
->>>>>>> 7dcf1d23b35e9e60d545e3a61e6c3c63f7cb3f15
 export default function Home() {
   return (
     <div>
       <Header />
-<<<<<<< HEAD
+
       {/* <PGList /> */}
       <main className="bg-[#0D1B2A] text-white">
         <Dashboard/>
       </main>
     </div>
-=======
+
       <PGList />
       </div>
->>>>>>> 7dcf1d23b35e9e60d545e3a61e6c3c63f7cb3f15
+
   );
 }
